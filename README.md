@@ -19,49 +19,49 @@ Portfólio técnico de infraestrutura em nuvem com Amazon Web Services (AWS), vo
 - Validação de acesso autorizado e não autorizado.
 - Remoção de recursos após a utilização.
 
-## Roteiro de implementações futuras
+## Roadmap de implementações
 
-O roteiro a seguir é uma seleção de práticas do AWS re/Start e propostas complementares. As atividades planejadas ainda não estão documentadas neste repositório e não representam competências já demonstradas. Os IDs identificam os laboratórios da grade fornecida; os detalhes e a organização podem ser ajustados após a execução. Atividades relacionadas podem compartilhar a mesma documentação.
+Roadmap de desenvolvimento técnico em infraestrutura AWS, contemplando computação, armazenamento, redes, segurança, monitoramento, automação e gerenciamento de recursos. As atividades abaixo estão planejadas e não representam competências já demonstradas. A documentação será disponibilizada progressivamente, conforme a execução e validação de cada implementação. As competências previstas poderão ser ajustadas após a execução.
 
 <details>
-<summary>Expandir roteiro por serviço AWS (30 implementações previstas)</summary>
+<summary>Visualizar roadmap técnico</summary>
 
-| Serviço | Implementação | Caminho previsto | Referência | Status |
-| --- | --- | --- | --- | --- |
-| Amazon S3 | Hospedagem de site estático | `amazon-s3/static-website/` | Lab 170 | Planejado |
-| Amazon S3 | Gerenciamento de objetos | `amazon-s3/object-management/` | Lab 184, 185 | Planejado |
-| Amazon S3 | Versionamento de objetos | `amazon-s3/bucket-versioning/` | Complementar | Planejado |
-| Amazon S3 | Políticas de ciclo de vida | `amazon-s3/lifecycle-management/` | Complementar | Planejado |
-| Amazon S3 | Replicação entre regiões | `amazon-s3/cross-region-replication/` | Complementar | Planejado |
-| Amazon EC2 | Provisionamento e acesso remoto | `amazon-ec2/remote-access/` | Lab 11 | Planejado |
-| Amazon EC2 | Criação e configuração de instâncias | `amazon-ec2/instance-provisioning/` | Lab 171, 172 | Planejado |
-| Amazon EC2 | Configuração de servidor web | `amazon-ec2/web-server/` | Complementar | Planejado |
-| Amazon EC2 | Monitoramento de instância | `amazon-ec2/monitoring/` | Lab 281 | Planejado |
-| Amazon EC2 | Escalabilidade automática | `amazon-ec2/auto-scaling/` | Lab 175 | Planejado |
-| Amazon VPC | Configuração de rede virtual | `amazon-vpc/networking/` | Lab 263, 264, 180 | Planejado |
-| Amazon VPC | Rede virtual com servidor web | `amazon-vpc/web-server/` | Lab 267 | Planejado |
-| AWS IAM | Gerenciamento de identidades e acessos | `aws-iam/access-control/` | Lab 279 | Planejado |
-| Amazon EBS | Armazenamento em blocos | `amazon-ebs/block-storage/` | Lab 182 | Planejado |
-| Amazon EFS | Armazenamento compartilhado | `amazon-efs/shared-storage/` | Complementar | Planejado |
-| Amazon RDS | Provisionamento e acesso a banco relacional | `amazon-rds/database/` | Lab 162 | Planejado |
-| Amazon RDS | Migração de banco de dados | `amazon-rds/database-migration/` | Lab 179 | Planejado |
-| Amazon Aurora | Introdução ao Amazon Aurora | `amazon-aurora/database/` | Lab 274 | Planejado |
-| Amazon DynamoDB | Banco de dados NoSQL | `amazon-dynamodb/nosql/` | Lab 275 | Planejado |
-| AWS Lambda | Execução de funções serverless | `aws-lambda/serverless/` | Lab 177, 178 | Planejado |
-| Amazon API Gateway | Gerenciamento de APIs | `amazon-api-gateway/api-management/` | Complementar | Planejado |
-| Elastic Load Balancing | Balanceamento de carga | `elastic-load-balancing/load-balancing/` | Lab 174 | Planejado |
-| Amazon Route 53 | Roteamento por failover | `amazon-route-53/failover-routing/` | Lab 176 | Planejado |
-| Amazon CloudWatch | Monitoramento de infraestrutura | `amazon-cloudwatch/monitoring/` | Lab 186 | Planejado |
-| AWS CloudTrail | Auditoria de atividades | `aws-cloudtrail/auditing/` | Lab 187 | Planejado |
-| AWS Systems Manager | Administração de recursos | `aws-systems-manager/administration/` | Lab 169 | Planejado |
-| AWS CloudFormation | Implantação automatizada | `aws-cloudformation/infrastructure-as-code/` | Lab 190, 192 | Planejado |
-| Storage Management | Gerenciamento de armazenamento | `storage-management/resource-management/` | Lab 183 | Planejado |
-| Resource Management | Gerenciamento por tags | `resource-management/tagging/` | Lab 188 | Planejado |
-| Resource Management | Otimização de utilização | `resource-management/utilization-optimization/` | Lab 189 | Planejado |
+| Serviço | Implementação | Competências técnicas previstas | Status |
+| --- | --- | --- | --- |
+| Amazon S3 | Hospedagem de site estático | Static Website Hosting, Bucket Policies, configuração de acesso | Planejado |
+| Amazon S3 | Gerenciamento de objetos | Object Storage, operações de upload, download e exclusão | Planejado |
+| Amazon S3 | Versionamento de objetos | S3 Versioning, recuperação de versões de objetos | Planejado |
+| Amazon S3 | Políticas de ciclo de vida | Lifecycle Rules, Storage Classes, expiração de objetos | Planejado |
+| Amazon S3 | Replicação entre regiões | Cross-Region Replication, redundância de dados, IAM Roles | Planejado |
+| Amazon EC2 | Provisionamento e acesso remoto | Linux, SSH, Key Pairs, Security Groups | Planejado |
+| Amazon EC2 | Criação e configuração de instâncias | AMI, Instance Types, Key Pairs, configuração de instâncias | Planejado |
+| Amazon EC2 | Configuração de servidor web | Linux, HTTP, configuração de serviços e Security Groups | Planejado |
+| Amazon EC2 | Monitoramento de instância | Métricas de instâncias, Status Checks, monitoramento | Planejado |
+| Amazon EC2 | Escalabilidade automática | Auto Scaling Groups, Launch Templates, Scaling Policies | Planejado |
+| Amazon VPC | Configuração de rede virtual | CIDR, Subnets, Route Tables, Internet Gateway | Planejado |
+| Amazon VPC | Rede virtual com servidor web | VPC, EC2, Subnets, Security Groups, conectividade HTTP | Planejado |
+| AWS IAM | Gerenciamento de identidades e acessos | IAM Users, Groups, Roles, Policies, Least Privilege | Planejado |
+| Amazon EBS | Armazenamento em blocos | EBS Volumes, anexação de volumes, sistemas de arquivos | Planejado |
+| Amazon EFS | Armazenamento compartilhado | EFS, NFS, Mount Targets, acesso compartilhado | Planejado |
+| Amazon RDS | Provisionamento e acesso a banco relacional | RDS, SQL, conectividade, configuração de acesso | Planejado |
+| Amazon RDS | Migração de banco de dados | Migração de dados, conectividade, validação de dados | Planejado |
+| Amazon Aurora | Introdução ao Amazon Aurora | Clusters Aurora, endpoints, conectividade SQL | Planejado |
+| Amazon DynamoDB | Banco de dados NoSQL | NoSQL, Partition Keys, operações de leitura e escrita | Planejado |
+| AWS Lambda | Execução de funções serverless | Funções Lambda, eventos, permissões de execução | Planejado |
+| Amazon API Gateway | Gerenciamento de APIs | APIs REST, endpoints, integração e controle de acesso | Planejado |
+| Elastic Load Balancing | Balanceamento de carga | Load Balancers, Listeners, Target Groups, Health Checks | Planejado |
+| Amazon Route 53 | Roteamento por failover | DNS, Failover Routing, Health Checks | Planejado |
+| Amazon CloudWatch | Monitoramento de infraestrutura | CloudWatch Metrics, Logs, Alarms | Planejado |
+| AWS CloudTrail | Auditoria de atividades | CloudTrail, eventos de API, trilhas de auditoria | Planejado |
+| AWS Systems Manager | Administração de recursos | Systems Manager, Managed Nodes, administração remota | Planejado |
+| AWS CloudFormation | Implantação automatizada | IaC, YAML/JSON, Templates, Stacks | Planejado |
+| Storage Management | Gerenciamento de armazenamento | Serviços de armazenamento, configuração e gestão de recursos | Planejado |
+| Resource Management | Gerenciamento por tags | Resource Tags, organização, identificação de recursos | Planejado |
+| Resource Management | Otimização de utilização | Utilização de recursos, dimensionamento, otimização de custos | Planejado |
 
 </details>
 
-As práticas de Linux, redes gerais, segurança de sistemas, AWS CLI, scripts, SQL, IA e troubleshooting terão documentação nos repositórios temáticos correspondentes, conforme o escopo. Projetos integrando serviços AWS em soluções independentes (por exemplo, arquitetura de três camadas, alta disponibilidade, aplicação serverless e hospedagem com CloudFront) poderão ter repositórios próprios. O repositório atual não contém essas soluções.
+Projetos que integram diversos serviços AWS em soluções independentes poderão receber repositórios próprios, conforme forem desenvolvidos e validados.
 
 ## Organização
 
