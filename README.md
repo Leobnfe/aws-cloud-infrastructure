@@ -9,7 +9,7 @@ Technical portfolio focused on cloud infrastructure with Amazon Web Services (AW
 | Service | Implementation | Applied skills |
 | --- | --- | --- |
 | Amazon S3 | [Secure object storage](https://github.com/Leobnfe/aws-cloud-infrastructure/blob/main/amazon-s3/secure-object-storage/README.md) | Private bucket, S3 Block Public Access, SSE-S3, presigned URLs, access validation, and resource cleanup |
-| Amazon EC2 | [Web server deployment and management](https://github.com/Leobnfe/aws-cloud-infrastructure/blob/main/amazon-ec2/web-server/README.md) | Amazon Linux 2023, Apache, user data, security groups, CloudWatch, EBS, vertical scaling, and termination protection |
+| Amazon EC2 | [Web server deployment and management](./amazon-ec2/webserver/README.md) | Amazon Linux 2023, Apache, user data, security groups, CloudWatch, EBS, vertical scaling, and termination protection |
 
 ## Skills demonstrated
 
