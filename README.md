@@ -9,6 +9,7 @@ Portfólio técnico de infraestrutura em nuvem com Amazon Web Services (AWS), vo
 | Serviço | Implementação | Competências aplicadas |
 | --- | --- | --- |
 | Amazon S3 | [Armazenamento seguro de objetos](./amazon-s3/secure-object-storage/README.md) | Bucket privado, Block Public Access, SSE-S3, Presigned URL, validação de acesso e cleanup |
+| Amazon EC2 | [Configuração e gerenciamento de servidor web](./amazon-ec2/web-server/README.md) | Amazon Linux 2023, Apache, User Data, Security Groups, CloudWatch, EBS, Vertical Scaling e Termination Protection |
 
 ## Competências demonstradas
 
@@ -18,6 +19,15 @@ Portfólio técnico de infraestrutura em nuvem com Amazon Web Services (AWS), vo
 - Compartilhamento temporário de objetos por URL pré-assinada.
 - Validação de acesso autorizado e não autorizado.
 - Remoção de recursos após a utilização.
+- Provisionamento e gerenciamento de instâncias Amazon EC2.
+- Configuração de servidores web Apache em Amazon Linux 2023.
+- Automatização da configuração inicial de instâncias com User Data e Bash.
+- Configuração de Security Groups e controle de tráfego HTTP.
+- Monitoramento de instâncias com Amazon CloudWatch e Status Checks.
+- Escalabilidade vertical por meio da alteração do tipo de instância.
+- Redimensionamento de volumes Amazon EBS.
+- Configuração e validação da proteção contra encerramento de instâncias.
+- Gerenciamento do ciclo de vida de instâncias EC2.
 
 ## Roadmap de implementações
 
@@ -28,14 +38,15 @@ Roadmap de desenvolvimento técnico em infraestrutura AWS, contemplando computa�
 
 | Serviço | Implementação | Competências técnicas previstas | Status |
 | --- | --- | --- | --- |
+| Amazon S3 | Armazenamento seguro de objetos | Bucket privado, Block Public Access, SSE-S3, Presigned URLs | Concluído |
 | Amazon S3 | Hospedagem de site estático | Static Website Hosting, Bucket Policies, configuração de acesso | Planejado |
 | Amazon S3 | Gerenciamento de objetos | Object Storage, operações de upload, download e exclusão | Planejado |
 | Amazon S3 | Versionamento de objetos | S3 Versioning, recuperação de versões de objetos | Planejado |
 | Amazon S3 | Políticas de ciclo de vida | Lifecycle Rules, Storage Classes, expiração de objetos | Planejado |
 | Amazon S3 | Replicação entre regiões | Cross-Region Replication, redundância de dados, IAM Roles | Planejado |
+| Amazon EC2 | Configuração de servidor web | Amazon Linux 2023, Apache, HTTP, User Data, Security Groups, CloudWatch, EBS, Vertical Scaling e Termination Protection | Concluído |
 | Amazon EC2 | Provisionamento e acesso remoto | Linux, SSH, Key Pairs, Security Groups | Planejado |
 | Amazon EC2 | Criação e configuração de instâncias | AMI, Instance Types, Key Pairs, configuração de instâncias | Planejado |
-| Amazon EC2 | Configuração de servidor web | Linux, HTTP, configuração de serviços e Security Groups | Planejado |
 | Amazon EC2 | Monitoramento de instância | Métricas de instâncias, Status Checks, monitoramento | Planejado |
 | Amazon EC2 | Escalabilidade automática | Auto Scaling Groups, Launch Templates, Scaling Policies | Planejado |
 | Amazon VPC | Configuração de rede virtual | CIDR, Subnets, Route Tables, Internet Gateway | Planejado |
@@ -70,14 +81,19 @@ As implementações são agrupadas por serviço AWS. Cada implementação possui
 ```text
 aws-cloud-infrastructure/
 ├── README.md
-└── amazon-s3/
-    └── secure-object-storage/
+├── amazon-s3/
+│   └── secure-object-storage/
+│       ├── README.md
+│       └── screenshots/
+└── amazon-ec2/
+    └── web-server/
         ├── README.md
+        ├── Evidence-index.md
         └── screenshots/
 ```
 
 ## Contexto
 
-A implementação atualmente documentada foi realizada em ambiente de laboratório AWS Sandbox, como prática complementar à formação AWS re/Start — Escola da Nuvem. Não representa uma carga de trabalho em produção.
+As implementações documentadas neste repositório foram realizadas em ambientes de laboratório AWS Sandbox, durante a formação AWS re/Start — Escola da Nuvem, incluindo atividades curriculares e práticas complementares. Não representam cargas de trabalho em produção.
 
 O repositório será ampliado conforme novas implementações forem concluídas e validadas. Apenas implementações com documentação publicada recebem links na seção de implementações documentadas.
